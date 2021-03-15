@@ -19,7 +19,7 @@ List of supported services:
 * [Team](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/team/supported.ts#L1)
 
 ```typescript
-import { Integrations, IntegrationOptions } from "@getamna/connectors"
+import { Integrations, IntegrationOptions } from "integrations"
 
 // authorizers are API Tokens for each service. 
 
