@@ -15,9 +15,18 @@ const taskService = integrations.getTaskService("Microsoft") // "Google" or "Tod
 * `TaskGroupUpdate` - same as TaskGroup but description and dueDate added
 
 
+## Notes
+
+**Microsoft Todos**
+- Microsoft does not support `getAllTasks` function. It requires a Task Group ID to be specified.
+
+**Todoist Notes**
+- No Task Group/Project required
+
+
 ## Methods
 
- `createTask(task: Task, taskListId?: string, dueDate?: Date):string`
+`createTask(task: Task, taskListId?: string, dueDate?: Date):string`
   
 Used to create a Task
 | Parameter  | Description |
@@ -34,7 +43,7 @@ Used to create a Task Group or Project in Todoist.
 | name   | name of the project or task group   |
 
 
-* `taskService.getTask(id:string, taskListId?: string): Task`
+`taskService.getTask(id:string, taskListId?: string): Task`
 
 Used to get specific Task
 | Parameter  | Description |
@@ -43,20 +52,20 @@ Used to get specific Task
 | taskListId | Reqiured by Microsoft |
 
 
-* `taskService.getAllTask()": Task[]`
+`taskService.getAllTask()": Task[]`
 Used to get all Task present
 
-* `taskService.getTaskGroup() : TaskGroup`
+`taskService.getTaskGroup() : TaskGroup`
 Used to get Task Group or Project present
 
-* `taskService.getAllTaskGroup(taskListId: string): TaskGroup[]`
+`taskService.getAllTaskGroup(taskListId: string): TaskGroup[]`
 
 Used to get all Task Group or Project present
 | Parameter  | Description |
 | ----------- | ----------- |
 | taskListId | Reqiured by Microsoft |
 
-* `taskService.updateTask(id: string, taskDetails: Partial<TaskUpdate>, taskListId?: string): boolean`
+`taskService.updateTask(id: string, taskDetails: Partial<TaskUpdate>, taskListId?: string): boolean`
 
 Used to update specific Task
 | Parameter  | Description |
@@ -65,7 +74,7 @@ Used to update specific Task
 | taskDetails | Partial of TaskUpdate to update necessary fields|
 | taskListId | Reqiured by Microsoft |
 
-* `taskService.updateTaskGroup(id: string, name: string): boolean`
+`taskService.updateTaskGroup(id: string, name: string): boolean`
 
 Used to update specific Task Group or Project
 | Parameter  | Description |
@@ -73,7 +82,7 @@ Used to update specific Task Group or Project
 | id  | id of the task group or project  |
 | name | name of project or task group |
 
-* `taskService.deleteTask(id: string, taskListId?: string): boolean`
+`taskService.deleteTask(id: string, taskListId?: string): boolean`
 
 Used to delete specific Task
 | Parameter  | Description |
@@ -81,7 +90,7 @@ Used to delete specific Task
 | id  | id of the task   |
 | taskListId | Reqiured by Microsoft |
 
-* `taskService.deleteTaskGroup(id: string): boolean`
+`taskService.deleteTaskGroup(id: string): boolean`
 
 Used to delete specific Task Group or Project
 | Parameter  | Description |
@@ -89,9 +98,4 @@ Used to delete specific Task Group or Project
 | id  | id of the task group   |
 
 
-**Microsoft Todo Notes**
-- Microsoft does not support getAllTask API
-
-**Todoist Notes**
-- No special ID required
 
