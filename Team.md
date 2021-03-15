@@ -18,14 +18,26 @@ const teamService = Integrations.getTeamService("Github") // "Github"|"Asana"|"J
 ## Notes
 This part of the library is still in-progress. Feel free to try it out.
 
+
 **Github**
-Github has only been tested with personal access tokens.
+- Github has only been tested with personal access tokens.
+- Owner Domain and repository name required for all methods
+
+
+**Asana**
+- For CreateIssue, pass ID of workplaceID for organization, no repoName needed
 
 **Jira**
-Jira has only been tested with personal access tokens.
+- Jira has only been tested with personal access tokens.
+- name of organization is required for all methods
+- testing on createIssue needed
+- searchAllIssue is not yet completed
 
-**Azure Devops**
-Azure Devops has only been tested with personal access tokens.
+**ADO**
+- Azure DevOps has only been tested with personal access tokens.
+- Pass name of the project as repoName
+- owner domain and project name required for all methods
+- getIssueByID may not function properly
 
 
 ## Methods
@@ -65,22 +77,4 @@ Used to delete a specific Issue
 | organization | Name of the organization/ owner domain  |
 | reposName | Name/ ID of repository or project  |
 
-
-**Github notes**
-- owner domain and repository name required for all methods
-
-
-**Asana**
-- For CreateIssue, pass ID of workplaceID for organization, no reposName needed
-
-
-**Jira**
-- name of organization is required for all methods
-- testing on createIssue needed
-- searchAllIssue is not yet completed
-
-**ADO**
-- Pass name of the project as reposName
-- owner domain and project name required for all methods
-- getIssueByID may not function properly
 
