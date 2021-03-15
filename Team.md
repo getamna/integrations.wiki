@@ -7,7 +7,7 @@ The Team API supports the following Services and normalizes your interactions.
 
 ### Setup
 ```
-const teamService = Integrations.use("Github") // "Github"|"Asana"|"Jira"|"ADO"
+const teamService = Integrations.getTeamService("Github") // "Github"|"Asana"|"Jira"|"ADO"
 ```
 
 ## Objects
