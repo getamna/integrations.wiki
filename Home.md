@@ -1,4 +1,4 @@
-The Integrations Repo supports integrations and has the ability to talk to multiple APIS.
+The Integrations Repo supports integrations and has the ability to talk to multiple APIs.
 
 Today, we support integrations of the following types and abstract over them to provide a common interaction model:
 
