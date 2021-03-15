@@ -23,7 +23,7 @@ const calendarService = Integrations.getCalendarService("Microsoft" as CalendarS
 **Outlook**
 - When creating an online event, onlineMeetingProvider is required
 
-**Gmail **
+**Gmail**
 - The URL is sufficient for online meeting as location
 
 
