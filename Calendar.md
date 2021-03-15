@@ -5,7 +5,7 @@ The Calendar API supports the following Services and normalizes your interaction
 
 ### Setup
 ```
-const calendarService = Integrations.use("Microsoft"|"Google")
+const calendarService = Integrations.getCalendarService("Microsoft" as CalendarServiceType) //"Google"
 ```
 
 ## Objects
@@ -16,6 +16,9 @@ const calendarService = Integrations.use("Microsoft"|"Google")
 * [`AttendeeResponse`](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/calendar/index.ts#L50)
 
 ## Notes
+**Recurring Events**
+- To represent a recurrence, we use [RFC recurrence](https://tools.ietf.org/html/rfc5545) and return it as a string. You can use the `rrule` library to parse the string and handle the recurrence. 
+
 
 **Outlook**
 - When creating an online event, onlineMeetingProvider is required
@@ -25,7 +28,7 @@ const calendarService = Integrations.use("Microsoft"|"Google")
 
 
 ## Methods
-* `calendarService.createEvent(event: CreateEvent): string`
+`calendarService.createEvent(event: CreateEvent): string`
 
 Used to create an Event
 | Parameter  | Description |
@@ -33,7 +36,7 @@ Used to create an Event
 | event       | Event object to create    |
 
 
-* `calendarService.updateEvent(event: updateEvent): boolean`
+`calendarService.updateEvent(event: updateEvent): boolean`
 
 Used to update an Event
 | Parameter  | Description |
@@ -41,24 +44,24 @@ Used to update an Event
 | updateEvent      | Event object with updated fields    |
 
 
-* `calendarService.getEventById(id:string): CalendarEvent`
+`calendarService.getEventById(id:string): CalendarEvent`
 
 Used to get a specific Event
 | Parameter  | Description |
 | ---------- | ----------- |
 | id     | id of the event    |
 
-* `calendarService.getEventFromRange(startDate: Date, endDate: Date, singleInstance: boolean): CalendarEvent[]`
+`calendarService.getEventFromRange(startDate: Date, endDate: Date, singleInstance: boolean): CalendarEvent[]`
 
 Used to get a specific Event
 | Parameter  | Description |
 | ---------- | ----------- |
 | startDate     | Date to start search   |
 | endDate | Date to end search |
-| singleInstance | if single instance wanted |
+| singleInstance | if recurring events should show up as single events rather than one instance|
 
 
-* `calendarService.deleteEvent(id:string): boolean`
+`calendarService.deleteEvent(id:string): boolean`
 
 Used to cancel the Event
 | Parameter  | Description |
