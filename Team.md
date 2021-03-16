@@ -11,9 +11,9 @@ const teamService = Integrations.getTeamService("Github") // "Github"|"Asana"|"J
 ```
 
 ## Objects
-* [`TeamIssue`](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/team/index.ts#L5)
+* [`TeamIssue`](https://github.com/getamna/integrations/blob/b85d61ac0c6fc41d01661f565969487bd4e4088d/services/team/index.d.ts#L3)
 * `CreateIssue` - same as TeamIssue without Id
-* [`Assignee`](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/team/index.ts#L18)
+* [`Assignee`](https://github.com/getamna/integrations/blob/b85d61ac0c6fc41d01661f565969487bd4e4088d/services/team/index.d.ts#L14)
 
 ## Notes
 This part of the library is still in-progress. Feel free to try it out.
