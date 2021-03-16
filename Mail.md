@@ -5,15 +5,15 @@ The Mail API supports the following Services and normalizes your interactions.
 
 ### Setup
 ```
-const mailService = Integrations.use("Microsoft"|"Google")
+const mailService = Integrations.getMailService("Microsoft" as MailServiceType)
 ```
 
 ## Objects
-* [`Message`](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/mail/index.ts#L5)
+* [`Message`](https://github.com/getamna/integrations/blob/b85d61ac0c6fc41d01661f565969487bd4e4088d/services/mail/index.d.ts#L3)
 * `DraftMessage` Same as message, without an id
-* [`EmailContact`](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/mail/index.ts#L25)
-* [`Thread`](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/mail/index.ts#L30)
-* [`SearchMessage`](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/mail/index.ts#L35)
+* [`EmailContact`](https://github.com/getamna/integrations/blob/b85d61ac0c6fc41d01661f565969487bd4e4088d/services/mail/index.d.ts#L21)
+* [`Thread`](https://github.com/getamna/integrations/blob/b85d61ac0c6fc41d01661f565969487bd4e4088d/services/mail/index.d.ts#L25)
+* [`SearchMessage`](https://github.com/getamna/integrations/blob/b85d61ac0c6fc41d01661f565969487bd4e4088d/services/mail/index.d.ts#L29)
 
 ## Methods
 * `mailService.sendMail(msg: DraftMessage): string`
