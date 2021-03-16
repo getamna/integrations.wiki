@@ -9,9 +9,9 @@ const taskService = integrations.getTaskService("Microsoft") // "Google" or "Tod
 ```
 
 ## Objects
-* [`Task`](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/tasks/index.ts#L5)
+* [`Task`](https://github.com/getamna/integrations/blob/b85d61ac0c6fc41d01661f565969487bd4e4088d/services/tasks/index.d.ts#L10)
 * `CreateTask` - same as Task, without ID, status, description, and createDate
-* [`TaskGroup`](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/tasks/index.ts#L24)
+* [`TaskGroup`](https://github.com/getamna/integrations/blob/b85d61ac0c6fc41d01661f565969487bd4e4088d/services/tasks/index.d.ts#L21)
 * `TaskGroupUpdate` - same as TaskGroup but description and dueDate added
 
 
