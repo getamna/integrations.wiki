@@ -9,11 +9,11 @@ const calendarService = Integrations.getCalendarService("Microsoft" as CalendarS
 ```
 
 ## Objects
-* [`CalendarEvent`](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/calendar/index.ts#L6)
+* [`CalendarEvent`](https://github.com/getamna/integrations/blob/b85d61ac0c6fc41d01661f565969487bd4e4088d/services/calendar/index.d.ts#L4)
 * `CreateEvent` - same as CalendarEvent without ID, and type, isOnlineMeeting, onlineMeetingProvider field added 
-* [`UpdateEvent`](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/calendar/index.ts#L38)
-* [`EventAttendee`](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/calendar/index.ts#L44)
-* [`AttendeeResponse`](https://github.com/getamna/integrations/blob/ea4c11d70e8e62b3ec08cb06ad81495a7f171c7e/connectors/src/services/calendar/index.ts#L50)
+* [`UpdateEvent`](https://github.com/getamna/integrations/blob/b85d61ac0c6fc41d01661f565969487bd4e4088d/services/calendar/index.d.ts#L33)
+* [`EventAttendee`](https://github.com/getamna/integrations/blob/b85d61ac0c6fc41d01661f565969487bd4e4088d/services/calendar/index.d.ts#L38)
+* [`AttendeeResponse`](https://github.com/getamna/integrations/blob/b85d61ac0c6fc41d01661f565969487bd4e4088d/services/calendar/index.d.ts#L43)
 
 ## Notes
 **Recurring Events**
